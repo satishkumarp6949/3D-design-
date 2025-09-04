@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ========== META =================================================== -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products – 3DPrintHub</title>
+
+  <!-- ========== CDN STYLESHEETS ======================================== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- ========== CUSTOM STYLE =========================================== -->
+  <style>
+    :root {
+      --primary: #ff7043;
+      --dark:    #141414;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    /* ---------- HERO ----------- */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1581090464777-f3220bbe1b8b?auto=format&fit=crop&w=1400&q=80")
+                   center/cover no-repeat;
+      min-height: 70vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      text-shadow: 0 2px 4px #0007;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,.55);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .btn-primary { background: var(--primary); border: none; }
+
+    .section-padding { padding: 4.5rem 0; }
+
+    .product-card {
+      transition: all .35s ease;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+.card-img-top {
+  height: 220px;         /* Fixed height for all product images */
+  object-fit: cover;     /* Ensures image fills the box without distortion */
+  object-position: center; /* Keeps the focus in center */
+  border-bottom: 1px solid #eee;
+}
+
+    footer { background: var(--dark); color: #ababab; }
+
+    /* ---------- ≤450px MEDIA QUERY ----------- */
+    @media (max-width: 450px) {
+      .hero h1 { font-size: 2rem; }
+      .section-padding { padding: 3rem 0 2.5rem; }
+      .navbar-brand { font-size: 1.25rem; }
+      footer .col-md-4 { margin-bottom: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== NAVBAR =================================================== -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">3D<span style="color:var(--primary)">Print</span>Hub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="nav" class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#testimonials">Testimonials</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ===================================================== -->
+<header class="hero">
+  <div class="hero-content" data-aos="fade-up">
+    <h1 class="display-4 fw-bold">Our Products</h1>
+    <p class="lead mt-3">Precision-engineered parts designed and printed to perform.</p>
+  </div>
+</header>
+
+<!-- ========== PRODUCTS GRID =========================================== -->
+<section class="section-padding">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5" data-aos="fade-up">Featured Products</h2>
+    <div class="row g-4">
+      <!-- Product 1 -->
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/AdvancedGearKitTrans.webp" 
+               class="card-img-top" alt="3D Printed Gear">
+          <div class="card-body">
+            <h5 class="card-title">High-Strength Gears</h5>
+            <p class="card-text">Durable, precision printed gears ideal for robotics and automotive applications.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 2 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/pro.avif" 
+               class="card-img-top" alt="Prototype casing">
+          <div class="card-body">
+            <h5 class="card-title">Prototype Casings</h5>
+            <p class="card-text">Sleek, functional housings for electronics with high detail SLA printing.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 3 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/models.jpg" 
+               class="card-img-top" alt="Medical model">
+          <div class="card-body">
+            <h5 class="card-title">Medical Models</h5>
+            <p class="card-text">Accurate anatomical models for surgical planning, education, and R&D.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- More products row -->
+    <div class="row g-4 mt-4">
+      <!-- Product 4 -->
+      <div class="col-md-4" data-aos="zoom-in">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/house.JPG" 
+               class="card-img-top" alt="Architectural model">
+          <div class="card-body">
+            <h5 class="card-title">Architectural Models</h5>
+            <p class="card-text">Scale models that bring designs to life with fine detail and realism.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 5 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="100">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/Carbon-Fiber-prints-3D-1536x864.jpg" 
+               class="card-img-top" alt="Aerospace component">
+          <div class="card-body">
+            <h5 class="card-title">Aerospace Components</h5>
+            <p class="card-text">Lightweight, high-performance parts tested for aerospace engineering.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <!-- Product 6 -->
+      <div class="col-md-4" data-aos="zoom-in" data-aos-delay="200">
+        <div class="card product-card h-100 shadow-sm">
+          <img src="images/Castable_Resins_1024x680.jpg" 
+               class="card-img-top" alt="Custom jewelry">
+          <div class="card-body">
+            <h5 class="card-title">Custom Jewelry</h5>
+            <p class="card-text">Fine-detail resin printing for unique jewelry designs and prototypes.</p>
+            <a href="#" class="btn btn-primary btn-sm">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER =================================================== -->
+<footer class="py-4">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      <div class="col-md-4 mb-3">
+        <h5 class="text-white">3DPrintHub</h5>
+        <p>123 Additive Ave<br>India, Bangalore</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h5 class="text-white">Contact</h5>
+        <p>Email: support@3dprinthub.com<br>Phone: +91 9876543210</p>
+      </div>
+      <div class="col-md-4">
+        <h5 class="text-white">Follow</h5>
+        <a href="#" class="text-decoration-none text-white me-3"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="text-decoration-none text-white me-3"><i class="bi bi-instagram"></i></a>
+        <a href="#" class="text-decoration-none text-white"><i class="bi bi-twitter"></i></a>
+      </div>
+    </div>
+    <hr class="border-secondary">
+    <p class="mb-0 text-center small">&copy; <span id="year"></span> 3DPrintHub. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- ========== SCRIPTS ================================================== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init({ duration: 800, once: true });
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
